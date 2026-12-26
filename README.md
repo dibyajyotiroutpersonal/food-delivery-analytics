@@ -55,7 +55,3 @@ python -c "import numpy, pandas, matplotlib, seaborn, plotly, dash, jupyter; pri
 
    
 
-## 5. Key Insights
-- **Top Hubs:** BTM Layout, Koramangala, and HSR Layout have the highest restaurant density.
-- **Online Ordering:** Delivery-enabled venues maintain higher median ratings and lower variance.
-- **Cost vs. Rating:** Higher dining cost moderately correlates with higher customer ratings (r ≈ 0.38).
